@@ -1,5 +1,5 @@
 
-# 23 GoF Design Patterns with example
+# 23 GoF Design Patterns with Examples
 
  **Creational Design Pattern**
 
@@ -22,6 +22,7 @@
 
  - Chain of Responsibility
  - Command
+ - Interpreter
  - Iterator
  - Mediator
  - Memento
